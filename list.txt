@@ -1,0 +1,25 @@
+6
+Add selection box on the right wall{
+12 0 25 7 2022
+Started
+}
+Make it possible to delete task after it is finished{
+12 0 25 7 2022
+Finished
+}
+Create warning if deadline is crossed{
+14 0 25 7 2022
+Untouched
+}
+add scroll actions and menu velocity variable{
+20 0 25 7 2022
+Untouched
+}
+make inventory for parallel{
+0 0 0 0 0
+Untouched
+}
+learn lua{
+0 0 0 0 0
+Untouched
+}
